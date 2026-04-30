@@ -1,0 +1,5 @@
+Gray_Leaf_Spot
+Healthy
+Maize_Leaf_Blight
+Maize_Rust
+Northern_Leaf_Blight
